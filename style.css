@@ -1,0 +1,292 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+body {
+    color: white;
+}
+
+
+header {
+    
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: black;
+    align-items: center;
+}
+
+
+
+
+
+nav a {
+    margin-left: 320px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff0000;
+}
+
+.hero {  
+    background: url(img/الخلفيه.jpg) no-repeat ;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    height: 90vh;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+
+.hero h2 {
+    font-size: 55px;
+    margin-bottom: 30px;
+}
+
+
+.hero p {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+
+.btn {
+    background: red;
+    padding: 12px 25px;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+
+.btn:hover {
+    background: darkred;
+}
+
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin: 50px 0 30px;
+}
+
+.cars {
+    background: linear-gradient(to bottom,white,black);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.car-box {
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.car-box img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.car-box:hover {
+    transform: scale(1.05);
+}
+
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+    margin-top: 40px;
+}
+
+
+
+
+
+
+
+
+
+
+.npnp{
+background-color: black;
+background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+height: 90vh;
+}
+
+
+
+.title{
+    display: flex;
+    justify-content: center;
+    color: rgba(247, 234, 234, 0.686);
+    font-size: 4.2em;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+
+.content{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+
+.card{
+    background-color: #ccc;
+    width: 21.25em;
+    box-shadow: 0 5px 25px rgba(1 1 1/15%);
+    border-radius: 10px;
+    padding: 25px;
+    margin: 15px;
+    transition: 0.7s ease;
+}
+
+
+.card :hover{
+transform: scale(1.1);
+}
+
+
+.icon{
+    color: black;
+    font-size: 8em;
+    text-align: center;
+}
+
+
+.info{
+    text-align: center;
+}
+
+
+.info h3{
+    color: black;
+    font-size: 1.2em;
+    font-weight: 700;
+    margin: 10px;
+}
+
+
+
+
+
+
+
+
+.rating {
+    direction: rtl; 
+    unicode-bidi: bidi-override;
+    text-align: center;
+    font-size: 100px; 
+}
+
+.rating input {
+    display: none; 
+}
+
+.rating label {
+    color: #ccc; 
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.rating label:hover,
+.rating label:hover ~ label {
+    color: gold; 
+}
+
+.rating input:checked ~ label {
+    color: #ccc; 
+}
+
+.rating input:checked + label,
+.rating input:checked + label ~ label {
+    color: gold; 
+}
+
+
+
+
+
+
+
+/* =====================================================
+   🔥 الريسبونسيف لكل الشاشات
+   ===================================================== */
+
+/* 📱 الموبايل الصغير */
+@media (max-width: 480px) {
+    :root { --frame-size: 230px; }
+
+    .nam h1 { font-size: 34px; }
+    .nam p { font-size: 22px; }
+
+    .btn {
+        width: 220px;
+        font-size: 18px;
+        padding: 12px 0;
+    }
+
+    .btn i { font-size: 20px; }
+}
+
+/* 📱 الموبايل الكبير */
+@media (max-width: 768px) {
+    :root { --frame-size: 280px; }
+
+    .nam h1 { font-size: 42px; }
+    .nam p { font-size: 26px; }
+
+    .btn {
+        width: 240px;
+        font-size: 20px;
+    }
+}
+
+/* 💻 اللابتوب */
+@media (min-width: 1024px) {
+    :root { --frame-size: 420px; }
+
+    .nam h1 { font-size: 65px; }
+    .nam p { font-size: 40px; }
+
+    .btn {
+        width: 300px;
+        font-size: 24px;
+    }
+}
+
+/* 🖥 الشاشات الكبيرة والتلفزيون */
+@media (min-width: 1400px) {
+    :root { --frame-size: 500px; }
+
+    .nam h1 { font-size: 80px; }
+    .nam p { font-size: 50px; }
+
+    .btn {
+        width: 330px;
+        font-size: 26px;
+    }
+}
